@@ -86,7 +86,7 @@ I build with a multi-agent development workflow. Agents accelerate the work; I o
 
 ## Repository Visibility
 
-Most of my development work lives in private repositories: employer-owned software, client engagements covered by confidentiality, and private commercial projects. My contribution activity reflects that work without exposing its code. I'm glad to walk through architecture, technical decisions, development practices, and implementation approaches in technical interviews and client conversations.
+Most of my development work lives in private repositories: employer-owned software, client engagements covered by confidentiality, and private commercial projects. I'm glad to walk through architecture, technical decisions, development practices, and implementation approaches in technical interviews and client conversations.
 
 ## Contact
 
