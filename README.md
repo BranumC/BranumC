@@ -12,7 +12,7 @@ I design, build, and secure AI-enabled software for the enterprise: MCP integrat
 
 ## About
 
-- **Director of Managed Services** at SpectrumVoIP, leading the company's enterprise AI and automation initiatives
+- **Director of Managed Services**, leading enterprise AI and automation initiatives
 - **7+ years** across managed services, systems engineering, cybersecurity, and technology leadership
 - **Hands-on engineer** who designs, develops, secures, and deploys custom enterprise software end to end
 - **Client-facing** by background, translating business problems into working systems for executives and non-technical teams
